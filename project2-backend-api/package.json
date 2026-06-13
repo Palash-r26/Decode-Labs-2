@@ -1,0 +1,15 @@
+{
+  "name": "project2-backend-api",
+  "version": "1.0.0",
+  "description": "This project is a simple REST API built using Node.js and Express. It serves as the backend \"brain\" of an application, handling requests and sending JSON responses.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
